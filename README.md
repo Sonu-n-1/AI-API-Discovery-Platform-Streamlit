@@ -67,7 +67,7 @@ Interactive web interface with five sections:
 ![Dashboard](https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Dashboard.png)
 
 ### 2. About Dashboard
-<img src="https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/About_Dashboard.png" width="800" alt="About Dashboard">
+<img src="https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/About_Dashbord.png" width="800" alt="About Dashboard">
 
 ### 3. AI API Providers
 ![API Providers](https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Api_providers.png)
@@ -85,7 +85,7 @@ Interactive web interface with five sections:
 ![Settings Screen](https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Settings_screen.png)
 
 ### 8. Streamlit Deployment
-<img src="https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Deploy_Dashboard.png" width="800" alt="Streamlit Deployment">
+<img src="https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Deploy_Dashbord.png" width="800" alt="Streamlit Deployment">
 
 ## Technologies Used
 
