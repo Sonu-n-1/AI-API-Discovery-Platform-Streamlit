@@ -61,6 +61,33 @@ Interactive web interface with five sections:
 - My API Keys
 - About
 
+## 📸 Application Screenshots
+
+### 1. Dashboard Overview
+![Dashboard](./screenshots/Dashboard.png)
+
+### 2. About Dashboard
+![About Dashboard](./screenshots/About_Dashboard.png)
+
+### 3. AI API Providers
+![API Providers](./screenshots/Api_providers.png)
+
+### 4. AI Model Explorer
+![Model Explorer](./screenshots/Model_Explorer.png)
+
+### 5. My API Keys
+![My API Keys](./screenshots/My_Api_keys.png)
+
+### 6. Updated API Key Interface
+![Updated My API Key](./screenshots/Updated_myApiKey.png)
+
+### 7. Application Settings
+![Settings Screen](./screenshots/Settings_screen.png)
+
+### 8. Streamlit Deployment
+![Deploy Dashboard](./screenshots/Deploy_Dashboard.png)
+
+
 ## Technologies Used
 
 - Python
@@ -70,6 +97,25 @@ Interactive web interface with five sections:
 - Jupyter Notebook
 - REST APIs
 - JSON
+
+## Project Structure
+
+```text
+AI API Discovery Platform/
+├── AI_API_Discovery_Platform.ipynb
+├── app.py
+├── README.md
+├── requirements.txt
+└── screenshots/
+    ├── About_Dashboard.png
+    ├── Api_providers.png
+    ├── Dashboard.png
+    ├── Deploy_Dashboard.png
+    ├── Model_Explorer.png
+    ├── My_Api_keys.png
+    ├── Settings_screen.png
+    └── Updated_myApiKey.png
+```
 
 ## Data Sources
 
