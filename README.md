@@ -98,15 +98,14 @@ Interactive web interface with five sections:
 - REST APIs
 - JSON
 
-## Project structure
+## Project Structure
 
+```text
 AI API Discovery Platform/
-│
 ├── AI_API_Discovery_Platform.ipynb
 ├── app.py
 ├── README.md
 ├── requirements.txt
-│
 └── screenshots/
     ├── About_Dashboard.png
     ├── Api_providers.png
@@ -116,6 +115,7 @@ AI API Discovery Platform/
     ├── My_Api_keys.png
     ├── Settings_screen.png
     └── Updated_myApiKey.png
+```
 
 ## Data Sources
 
