@@ -60,6 +60,9 @@ Interactive web interface with five sections:
 - Model Explorer
 - My API Keys
 - About
+## Application Screenshots
+
+<img src="https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Dashboard.png" width="800" alt="Dashboard Screenshot">
 
 ## 📸 Application Screenshots
 
