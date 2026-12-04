@@ -87,7 +87,6 @@ Interactive web interface with five sections:
 ### 8. Streamlit Deployment
 ![Deploy Dashboard](./screenshots/Deploy_Dashboard.png)
 
-
 ## Technologies Used
 
 - Python
