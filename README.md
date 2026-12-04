@@ -64,28 +64,28 @@ Interactive web interface with five sections:
 ## 📸 Application Screenshots
 
 ### 1. Dashboard Overview
-![Dashboard](./screenshots/Dashboard.png)
+![Dashboard](https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Dashboard.png)
 
 ### 2. About Dashboard
-![About Dashboard](./screenshots/About_Dashboard.png)
+![About Dashboard](https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/About_Dashboard.png)
 
 ### 3. AI API Providers
-![API Providers](./screenshots/Api_providers.png)
+![API Providers](https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Api_providers.png)
 
 ### 4. AI Model Explorer
-![Model Explorer](./screenshots/Model_Explorer.png)
+![Model Explorer](https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Model_Explorer.png)
 
 ### 5. My API Keys
-![My API Keys](./screenshots/My_Api_keys.png)
+![My API Keys](https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/My_Api_keys.png)
 
 ### 6. Updated API Key Interface
-![Updated My API Key](./screenshots/Updated_myApiKey.png)
+![Updated My API Key](https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Updated_myApiKey.png)
 
 ### 7. Application Settings
-![Settings Screen](./screenshots/Settings_screen.png)
+![Settings Screen](https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Settings_screen.png)
 
 ### 8. Streamlit Deployment
-![Deploy Dashboard](./screenshots/Deploy_Dashboard.png)
+![Deploy Dashboard](https://raw.githubusercontent.com/Sonu-n-1/AI-API-Discovery-Platform-Streamlit/main/screenshots/Deploy_Dashboard.png)
 
 ## Technologies Used
 
