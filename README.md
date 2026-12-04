@@ -64,29 +64,28 @@ Interactive web interface with five sections:
 ## 📸 Application Screenshots
 
 ### 1. Dashboard Overview
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard](./screenshots/Dashboard.png)
 
 ### 2. About Dashboard
-![About Dashboard](screenshots/About_Dashboard.png)
+![About Dashboard](./screenshots/About_Dashboard.png)
 
 ### 3. AI API Providers
-![API Providers](screenshots/Api_providers.png)
+![API Providers](./screenshots/Api_providers.png)
 
 ### 4. AI Model Explorer
-![Model Explorer](screenshots/Model_Explorer.png)
+![Model Explorer](./screenshots/Model_Explorer.png)
 
 ### 5. My API Keys
-![My API Keys](screenshots/My_Api_keys.png)
+![My API Keys](./screenshots/My_Api_keys.png)
 
 ### 6. Updated API Key Interface
-![Updated My API Key](screenshots/Updated_myApiKey.png)
+![Updated My API Key](./screenshots/Updated_myApiKey.png)
 
 ### 7. Application Settings
-![Settings Screen](screenshots/Settings_screen.png)
+![Settings Screen](./screenshots/Settings_screen.png)
 
 ### 8. Streamlit Deployment
-![Deploy Dashboard](screenshots/Deploy_Dashboard.png)
-
+![Deploy Dashboard](./screenshots/Deploy_Dashboard.png)
 
 ## Technologies Used
 
