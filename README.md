@@ -67,7 +67,7 @@ Interactive web interface with five sections:
 ![Dashboard](screenshots/Dashboard.png)
 
 ### 2. About Dashboard
-![About Dashboard](screenshots/About_Dashboard.png)
+![About Dashboard](./screenshots/About_Dashboard.png)
 
 ### 3. AI API Providers
 ![API Providers](screenshots/Api_providers.png)
@@ -85,7 +85,7 @@ Interactive web interface with five sections:
 ![Settings Screen](screenshots/Settings_screen.png)
 
 ### 8. Streamlit Deployment
-![Deploy Dashboard](screenshots/Deploy_Dashboard.png)
+![Deploy Dashboard](./screenshots/Deploy_Dashboard.png)
 
 
 ## Technologies Used
