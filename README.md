@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-AI API Discovery Platform is an intermediate-level Python, Data Science, and Streamlit project designed to discover AI API providers, explore publicly available AI models, and manage personal API keys through a single dashboard.
+AI API Discovery Platform is an deployed Python, Data Science, and Streamlit project designed to discover AI API providers, explore publicly available AI models, and manage personal API keys through a single dashboard.
 
 The platform helps developers find AI providers, explore model information, and access official API key generation pages.
 
